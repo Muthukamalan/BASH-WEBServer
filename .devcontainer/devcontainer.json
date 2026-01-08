@@ -1,0 +1,16 @@
+{
+  "name": "WebServer",
+  "image": "ghcr.io/astral-sh/uv:debian",
+  "postCreateCommand": "apt update && apt install bash-builtins",
+  "customizations": {
+    "vscode": { 
+      "extensions": [
+      ]
+    }
+  },
+
+  "forwardPorts": [
+    8080,
+    8000
+  ]
+}
